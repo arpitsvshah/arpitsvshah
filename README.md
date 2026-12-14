@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Arpit Shah 👋
 
-<!--
-**arpitsvshah/arpitsvshah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Power Platform developer** working across governance, development and support, with a background in **SharePoint, C#/.NET and front-end**.
 
-Here are some ideas to get you started:
+## 🐍 Currently
+Learning **Python + local AI in public**: 1 hour a night, 12 weeks.
+➡️ [python-learning-journey](https://github.com/arpitsvshah/python-learning-journey)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 What I'm building
+- Python tools for Power Platform **governance**: inventory, stale and orphaned resource reports
+- **Local AI** (Ollama on a laptop GPU) for summarising reports and triaging failing flows
+- Coming up: Dataverse & Microsoft Graph from Python, FastAPI + Power Apps custom connectors
+
+## 🛠️ Stack
+Power Apps · Power Automate · Dataverse · SharePoint · C# / .NET · JavaScript / front-end · Python · Ollama · Git & GitHub
+
+## 📫 Connect
+[LinkedIn](https://www.linkedin.com/in/arpitsshah)
